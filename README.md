@@ -6,14 +6,25 @@
 - 🌍 Based in **New Delhi,India**
 - Reach out me  [Email Me](mailto:sajjaanaasht@gmail.com) or [Twitter](https://twitter.com/ctrlsazz)
 - Working with **MERN, NextJs, Typescript** nowdays!
-## 🧰 Tools & Technologies  
+## 🧰 Tools & Technologies
 
-- **Languages:** JavaScript/TypeScript, HTML, CSS  
-- **Frameworks/Libraries:** React.js, Next.js, Nodej.js/Express.js.  
-- **Databases:** MongoDB, PostgreSQL.
-- **Version Control:** Git & GitHub.
-- **ORM:** Prisma, Mongoose.
-- **Misc:** Docker,TailwindCSS.
+- Languages: JavaScript/TypeScript, HTML, CSS, SQL
+
+- Frameworks/Libraries: React.js, Next.js, Node.js, Express.js, Tailwind CSS
+
+- Databases: MongoDB, PostgreSQL, Redis, Pinecone (Vector Database)
+
+- AI/Backend: OpenAI API, RAG (Retrieval Augmented Generation), Semantic Search, BullMQ
+
+- DevOps/Infrastructure: Docker, NGINX, Cloudflare
+
+- Version Control: Git & GitHub
+
+- ORM: Prisma, Mongoose
+
+- Cloud & Storage: AWS S3
+
+- Architecture: Microservices, REST APIs, Load Balancing, Background Job Processing, Queue-Based Architecture
 
 
 ## 🌱 Current Goals  
