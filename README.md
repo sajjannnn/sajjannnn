@@ -1,44 +1,60 @@
+
 # Hey! I'm Sajjan Kumar 👋
 
-## Software Engineer 
+## Software Engineer | AI & Backend Engineering
 
-## 💼 About Me  
-- 🌍 Based in **New Delhi,India**
-- Reach out me  [Email Me](mailto:sajjaanaasht@gmail.com) or [Twitter](https://twitter.com/ctrlsazz)
-- Working with **MERN, NextJs, Typescript** nowdays!
+## 💼 About Me
+
+- 🌍 Based in New Delhi, India
+- 💻 Former Full Stack Engineer Intern at Akxr
+- 🤖 Building AI-powered applications, agentic systems, and scalable backend architectures
+- 🧠 Interested in LLM Engineering, Distributed Systems, and System Design
+- 🌐 [Portfolio](https://sajjan.codes/)
+- 📧 [Email Me](mailto:sajjanaasht@gmail.com)
+
 ## 🧰 Tools & Technologies
 
-- Languages: JavaScript/TypeScript, HTML, CSS, SQL
+- **Languages:** Python, C++, JavaScript, TypeScript, SQL
+- **AI & LLM Engineering:** RAG, CRAG, GraphRAG, LangChain, LangGraph, Fine-tuning, Exa MCP, ML Algorithms
+- **Machine Learning:** PyTorch, Hugging Face, Wav2Vec2
+- **Backend:** FastAPI, Node.js, Express.js, REST APIs, JWT, RBAC, Prisma, TypeORM, Zod, OpenAPI
+- **Frontend:** React.js, Next.js, TanStack Query, Tailwind CSS, HTML5
+- **Databases & Vector Search:** PostgreSQL, Redis, Pinecone, pgvector, Neo4j, FAISS
+- **Cloud & Infrastructure:** AWS, Docker, NGINX, CI/CD, Cloudflare, BullMQ, OpenTelemetry, Pino
+- **Architecture:** Microservices, Distributed Systems, Load Balancing, Event-Driven Architecture, Asynchronous Processing
+- **Version Control:** Git & GitHub
 
-- Frameworks/Libraries: React.js, Next.js, Node.js, Express.js, Tailwind CSS
+## 🚀 Featured Projects
 
-- Databases: MongoDB, PostgreSQL, Redis, Pinecone (Vector Database)
+### [Studify](https://github.com/sajjannnn/Studify)
+RAG-powered academic document Q&A platform built with 7 microservices, multi-stage retrieval, and asynchronous document processing.
 
-- AI/Backend: OpenAI API, RAG (Retrieval Augmented Generation), Semantic Search, BullMQ
+### [Career Compass](https://github.com/sajjannnn/career-compass)
+Agentic AI career assistant leveraging LangGraph, multi-agent orchestration, CRAG, GraphRAG, and persistent semantic memory.
 
-- DevOps/Infrastructure: Docker, NGINX, Cloudflare
+### [Kannada Speech-to-Text](https://github.com/sajjannnn/kannada-asr-wav2vec2)
+End-to-end Kannada ASR system built by fine-tuning a 94M-parameter Wav2Vec2 model using PyTorch and Hugging Face.
 
-- Version Control: Git & GitHub
+## 🏆 Competitive Programming
 
-- ORM: Prisma, Mongoose
+- Solved 300+ DSA problems
+- 3-Star CodeChef (Max Rating: 1643)
+- Global Rank 49 in CodeChef Starters #192
 
-- Cloud & Storage: AWS S3
+## 🌱 Current Goals
 
-- Architecture: Microservices, REST APIs, Load Balancing, Background Job Processing, Queue-Based Architecture
+- Building production-grade AI and agentic applications
+- Exploring advanced RAG architectures and LLM inference systems
+- Deepening my knowledge of distributed systems and system design
+- Developing scalable and reliable cloud-native applications
 
+## 📫 Connect With Me
 
-## 🌱 Current Goals  
-- Building real-world MERN stack projects  
-- Improving clean code & problem-solving skills  
-- Learning deployment and DevOps basics  
-
-
-## 📫 Connect With Me  
+- [LinkedIn](https://linkedin.com/in/sajjan-kumar18)
 - [X/Twitter](https://twitter.com/ctrlsazz)
-- [LinkedIn](https://linkedin.com/in/sajjan-kumar18)<br/>
 
-![](https://nirzak-streak-stats.vercel.app/?user=sajjannnn&theme=tokyonight&hide_border=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=sajjannnn&theme=tokyonight&hide_border=false)
+
 [![](https://visitcount.itsvg.in/api?id=sajjannnn&icon=0&color=0)](https://visitcount.itsvg.in)
 
-
-*Be Curious*  
+*Be Curious.*
